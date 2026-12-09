@@ -1,0 +1,54 @@
+{
+  "generated_at_utc": "2026-12-09T11:48:48.122048+00:00",
+  "source": "OpenWeather",
+  "successful_count": 3,
+  "error_count": 1,
+  "results": [
+    {
+      "city": "Antalya",
+      "country": "TR",
+      "coordinates": [
+        36.8872942,
+        30.7074549
+      ],
+      "temp": 12.03,
+      "feels_like": 9.92,
+      "humidity": 24.0,
+      "description": "açık",
+      "umbrella_warning": false
+    },
+    {
+      "city": "İzmir",
+      "country": "TR",
+      "coordinates": [
+        38.4224548,
+        27.1310699
+      ],
+      "temp": 10.53,
+      "feels_like": 8.81,
+      "humidity": 45.0,
+      "description": "parçalı az bulutlu",
+      "umbrella_warning": false
+    },
+    {
+      "city": "İstanbul",
+      "country": "TR",
+      "coordinates": [
+        41.0091982,
+        28.9662187
+      ],
+      "temp": 7.96,
+      "feels_like": 5.2,
+      "humidity": 53.0,
+      "description": "parçalı az bulutlu",
+      "umbrella_warning": false
+    }
+  ],
+  "errors": [
+    {
+      "city": "Karabukk",
+      "country": "TR",
+      "error": "Şehir bulunamadı."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "name": "İstanbul",
+    "country": "TR"
+  },
+  {
+    "name": "Ankara",
+    "country": "TR"
+  },
+  {
+    "name": "İzmir",
+    "country": "TR"
+  },
+  {
+    "name": "Erzurum",
+    "country": "TR"
+  },
+  {
+    "name": "Antalya",
+    "country": "TR"
+  },
+
+  {
+    "name": "Karabukk",
+    "country": "TR"
+  }
+
+]
